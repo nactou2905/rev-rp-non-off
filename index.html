@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Révolution RP - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-line">RÉVOLUTION...</div>
+            <div class="loader-line">Une vraie histoire depuis +3ans</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Logo Révolution RP">
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-ellipsis-h"></i>
+            </button>
+            <div class="nav-buttons">
+                <a href="index.html" class="nav-btn">Accueil</a>
+                <a href="musique.html" class="nav-btn">Musique</a>
+                <a href="streamers.html" class="nav-btn">Streamers</a>
+                <a href="reglement.html" class="nav-btn">Règlement</a>
+                <a href="#" class="icon-btn fivem" title="Rejoindre le serveur FiveM">
+                    <i class="fas fa-gamepad"></i>
+                </a>
+                <a href="#" class="icon-btn discord" title="Rejoindre Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </div>
+            <div class="mobile-nav">
+                <a href="index.html" class="nav-btn">Accueil</a>
+                <a href="musique.html" class="nav-btn">Musique</a>
+                <a href="streamers.html" class="nav-btn">Streamers</a>
+                <a href="reglement.html" class="nav-btn">Règlement</a>
+                <a href="#" class="icon-btn fivem" title="Rejoindre le serveur FiveM">
+                    <i class="fas fa-gamepad"></i> <span style="margin-left:8px;">FiveM</span>
+                </a>
+                <a href="#" class="icon-btn discord" title="Rejoindre Discord">
+                    <i class="fab fa-discord"></i> <span style="margin-left:8px;">Discord</span>
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <section class="presentation">
+                <h2>Bienvenue dans la Révolution</h2>
+                <p>Révolution RP est bien plus qu'un simple serveur FiveM. C'est une communauté soudée, une expérience immersive où chaque joueur écrit sa propre histoire. Depuis plus de 3 ans, nous offrons un cadre unique mêlant rôle-play de qualité, optimisations performantes et événements inoubliables.</p>
+                
+                <h2>Pourquoi nous rejoindre ?</h2>
+                <div class="why-join">
+                    <div class="why-item"><i class="fas fa-users"></i><h3>Communauté active</h3><p>Des joueurs passionnés et une équipe à l'écoute 24h/24.</p></div>
+                    <div class="why-item"><i class="fas fa-rocket"></i><h3>Optimisation</h3><p>Serveur 120fps, scripts sur mesure et zero lag.</p></div>
+                    <div class="why-item"><i class="fas fa-shield-alt"></i><h3>Sécurité & Équité</h3><p>Anti-cheat puissant et staff impartial pour un jeu sain.</p></div>
+                    <div class="why-item"><i class="fas fa-calendar-alt"></i><h3>Événements exclusifs</h3><p>Concours, soirées à thème, et récompenses chaque semaine.</p></div>
+                </div>
+                
+                <h2>Nos chiffres</h2>
+                <div class="stats">
+                    <div class="stat-item"><div class="stat-number">490+</div><div class="stat-label">Joueurs en soirée</div></div>
+                    <div class="stat-item"><div class="stat-number">3+</div><div class="stat-label">Ans d'expérience</div></div>
+                </div>
+            </section>
+            
+            <footer class="footer-boxes">
+                <div class="streamers-grid">
+                    <div class="box">
+                        <div class="box-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Astuces</h3>
+                        <p>Conseils pour bien débuter</p>
+                        <button class="box-link" id="astuces-btn">Voir les astuces</button>
+                    </div>
+                    <div class="box">
+                        <div class="box-icon"><i class="fab fa-tiktok"></i></div>
+                        <h3>TikTok</h3>
+                        <p>Rejoins notre communauté</p>
+                        <button class="box-link redirect-btn" data-url="https://www.tiktok.com/@revrpfivem_gta" data-type="web">@revrpfivem_gta</button>
+                    </div>
+                    <div class="box">
+                        <div class="box-icon"><i class="fas fa-store"></i></div>
+                        <h3>BOUTIQUE</h3>
+                        <p>Des packs exclusifs</p>
+                        <button class="box-link redirect-btn" data-url="https://shop.rev-rp.fr/" data-type="web">Acheter</button>
+                    </div>
+                </div>
+                <div class="copyright">Site Révolution RP Non-Off</div>
+            </footer>
+        </main>
+    </div>
+
+   
+    <div class="modal-overlay" id="astuces-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h2>Astuces pour bien démarrer</h2>
+            <div class="astuces-grid">
+                <div class="astuce-item"><i class="fas fa-hand-holding-usd"></i><p>Gagne de l'argent rapidement avec les petits boulots.</p></div>
+                <div class="astuce-item"><i class="fas fa-car"></i><p>Personnalise ta voiture pour gagner en style et en performance.</p></div>
+                <div class="astuce-item"><i class="fas fa-users"></i><p><a href="reglement.html" style="color: #4aa3df; text-decoration: none;">Bien lire le règlement</a></p></div>
+                <div class="astuce-item"><i class="fas fa-map-marked-alt"></i><p>Explore la carte pour découvrir des lieux secrets.</p></div>
+                <div class="astuce-item"><i class="fas fa-microphone-alt"></i><p>Utilise un micro de qualité pour un meilleur RP.</p></div>
+                <div class="astuce-item"><i class="fas fa-clock"></i><p>Connecte-toi aux heures de pointe pour plus d'interactions.</p></div>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="modal-overlay redirect-modal" id="redirect-modal">
+        <div class="modal-content">
+            <div class="redirect-message" id="redirect-message">Redirection en cours</div>
+            <div class="redirect-dots" id="redirect-dots">
+                <span>.</span><span>.</span><span>.</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

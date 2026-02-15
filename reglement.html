@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Révolution RP - Règlement</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+       
+        .reglement-intro {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #333;
+            background: #111;
+            border-radius: 5px;
+        }
+        .reglement-intro p:first-child {
+            color: red;
+            text-decoration: underline;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .reglement-intro ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .reglement-intro li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            color: #ccc;
+        }
+        .reglement-intro li::before {
+            content: "-";
+            position: absolute;
+            left: 0;
+            color: #888;
+            font-weight: bold;
+        }
+       
+        .reglement-section {
+            margin-bottom: 40px;
+        }
+        .reglement-section h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .reglement-section.lexique h2 {
+            color: #FFAA00;
+        }
+      
+        .reglement-section.reglement h2 {
+            color: #4aa3df;
+        }
+      
+        .lexique-content h3,
+        .reglement-content h3 {
+            color: #fff;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        .lexique-content h4,
+        .reglement-content h4 {
+            color: #ddd;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+            font-weight: normal;
+        }
+        .lexique-content hr,
+        .reglement-content hr {
+            border: 1px solid #333;
+            margin: 20px 0;
+        }
+        .lexique-content p,
+        .reglement-content p,
+        .reglement-content li {
+            color: #ccc;
+            line-height: 1.6;
+        }
+        .reglement-content ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .reglement-content a {
+            color: #4aa3df;
+            text-decoration: none;
+        }
+        .reglement-content a:hover {
+            text-decoration: underline;
+        }
+
+  
+        .team-bubble-container {
+            text-align: right;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+       
+        .team-bubble {
+            display: inline-block;
+            background: linear-gradient(45deg, #4aa3df, #87CEEB, #4aa3df, #87CEEB);
+            background-size: 300% 300%;
+            color: #0a0a0a;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 15px; 
+            box-shadow: 0 4px 15px rgba(74, 163, 223, 0.3);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            cursor: default;
+            animation: gradientShift 6s ease infinite;
+            border: 2px solid rgba(255,255,255,0.2);
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .team-bubble:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(74, 163, 223, 0.5);
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+    
+        @media (max-width: 768px) {
+            .team-bubble {
+                padding: 8px 16px;
+                font-size: 0.8rem;
+                border-radius: 10px; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-line">RÉVOLUTION...</div>
+            <div class="loader-line">Une vraie histoire depuis +3ans</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Logo Révolution RP">
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-ellipsis-h"></i>
+            </button>
+            <div class="nav-buttons">
+                <a href="index.html" class="nav-btn">Accueil</a>
+                <a href="musique.html" class="nav-btn">Musique</a>
+                <a href="streamers.html" class="nav-btn">Streamers</a>
+                <a href="reglement.html" class="nav-btn">Règlement</a>
+                <a href="#" class="icon-btn fivem" title="Rejoindre le serveur FiveM">
+                    <i class="fas fa-gamepad"></i>
+                </a>
+                <a href="#" class="icon-btn discord" title="Rejoindre Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </div>
+            <div class="mobile-nav">
+                <a href="index.html" class="nav-btn">Accueil</a>
+                <a href="musique.html" class="nav-btn">Musique</a>
+                <a href="streamers.html" class="nav-btn">Streamers</a>
+                <a href="reglement.html" class="nav-btn">Règlement</a>
+                <a href="#" class="icon-btn fivem" title="Rejoindre le serveur FiveM">
+                    <i class="fas fa-gamepad"></i> <span style="margin-left:8px;">FiveM</span>
+                </a>
+                <a href="#" class="icon-btn discord" title="Rejoindre Discord">
+                    <i class="fab fa-discord"></i> <span style="margin-left:8px;">Discord</span>
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <div class="reglement-container">
+                <!-- Introduction -->
+                <div class="reglement-intro">
+                    <p>Voici le règlement officiel concernant le serveur Revolution RP.</p>
+                    <ul>
+                        <li>Nul n'est censé l'ignorer et chacun se doit de le respecter.</li>
+                        <li>En cas de non-respect, des sanctions seront appliquées.</li>
+                        <li>Si vous faites justice vous même, vous vous exposez aux mêmes sanctions.</li>
+                        <li>Il peut également être sujet à des changements.</li>
+                        <li>Les règles peuvent être assouplies pour les besoins d'une scène, sous condition de dossier préalablement accepté par l'administration.</li>
+                    </ul>
+                </div>
+
+                <!-- Section Lexique RP -->
+                <section class="reglement-section lexique">
+                    <h2>Lexique RP</h2>
+                    <div class="lexique-content">
+                        <!-- POWERGAMING -->
+                        <h3>POWERGAMING :</h3>
+                        <p>Le powergame consiste à faire quelque chose qui serait impossible à réaliser dans la vie réelle. Cela consiste également à s'octroyer une sorte d'avantage et donc forcer les choses en sa faveur sans donner aucune chance à la partie adverse.</p>
+                        <p><strong>Exemple :</strong> Lorsque vous vous prenez un obstacle à grande vitesse, jouez la scène d'accident comme elle se doit. Même chose quand on vous renverse ou encore quand vous recevez du gaz lacrymogène lors de manifestations par exemple. Soyez baigné et réaliste !</p>
+                        
+                        <hr>
+                        
+                        <!-- METAGAMING -->
+                        <h3>METAGAMING :</h3>
+                        <p>Utiliser des informations <strong>OOC (Out Of Character)</strong> dans un contexte <strong>IC (In Character/En Jeu)</strong> est strictement prohibé. Inciter quelqu'un à métagame est également interdit. Cela inclut des informations que les autres joueurs n'ont aucune raison de connaître. Même si sur Discord ou autres, votre ami vous dit que le gars derrière vous vend du cannabis vous devez faire comme s'il n'avait rien dit car sinon cela serait du métagame vu que vous utilisez des informations obtenues de manière <strong>OOC</strong> dans un contexte <strong>IC</strong>. Il est interdit également d'utiliser des informations vues sur Twitch pour les utiliser directement InGame, tout ceci vaudra un avertissement pour tous.</p>
+                        
+                        <hr>
+                        
+                        <!-- CARJACKING -->
+                        <h3>CARJACKING :</h3>
+                        <p>Le carjack est le fait d'éjecter un joueur de son véhicule sans sa permission et donc généralement de lui voler le véhicule. Il est interdit de carjack sans scène roleplay et donc sans interaction. Néanmoins il est autorisé de carjack un joueur de son véhicule (avec un motif valable) dans les moments où une scène rôleplay est impossible car cela prendrait trop de temps, par exemple lors d'une course poursuite.</p>
+                        
+                        <hr>
+                        
+                        <!-- MASSRP -->
+                        <h3>MASSRP :</h3>
+                        <p>Il s'agit de prendre en considération le fait que vous ne soyez pas tout seul en ville, dans un quartier ou autre. Il faut donc considérer qu'il y a des piétons, des habitants, des salariés d'entreprises, des fonctionnaires de l'État, etc… autre que les joueurs eux-mêmes.</p>
+                        <p>Par exemple : Dans un commissariat, vous devez prendre en considération qu'il y a des dizaines de policiers présents sur place à toutes heures de la journée.</p>
+                        
+                        <hr>
+                        
+                        <!-- FEAR RP -->
+                        <h3>FEAR RP :</h3>
+                        <p>Il s'agit simplement du fait d'avoir peur en RP, non-pas parce que vous, joueur, avez peur ou non, mais parce que votre personnage peut avoir à la ressentir lors de certaines situations. Bien que nous comprenions que vous soyez tous des gros durs à cuire, le NoFear RP n'est pas toléré, vous ne pouvez pas rester de marbre quelle que soit la situation.</p>
+                        
+                        <hr>
+                        
+                        <!-- CHICKEN RUN -->
+                        <h3>CHICKEN RUN :</h3>
+                        <p>Le chicken-run est comme son nom l'indique le fait de courir comme une poule. Sur GTA V, il s'agit d'essayer de zigzaguer dans tous les sens pour essayer d'éviter un maximum les projectiles (balles, objets etc...). Il va de soi que cela est interdit.</p>
+                        
+                        <hr>
+                        
+                        <!-- DRIVE BY -->
+                        <h3>DRIVE BY :</h3>
+                        <p>Désigne le fait de tirer depuis un véhicule. Le drive by est interdit car celui-ci n'encourage pas la création de scènes.</p>
+                        
+                        <hr>
+                        
+                        <!-- COPBAIT -->
+                        <h3>COPBAIT :</h3>
+                        <p>Cette notion consiste à s'amuser avec les Forces de l'Ordres, dans l'optique de réaliser des courses poursuites, de jouer avec eux. Le CopBait est totalement interdit sur le serveur, à aucun moment, IRL parlant, une personne n'irait devant le commissariat afin de s'amuser avec la Police, dans l'optique de réaliser une Course Poursuite.</p>
+                        
+                        <hr>
+                        
+                        <!-- ZONE SAFE (définition) -->
+                        <h3>ZONE SAFE :</h3>
+                        <p>Zone dans laquelle il est totalement interdit d'entreprendre une action illégale. (Soumis à réglementation)</p>
+                        
+                        <hr>
+                        
+                        <!-- FREEPUNCH / FREEKILL -->
+                        <h3>FREEPUNCH / FREEKILL :</h3>
+                        <p>Le Freepunch est le fait de frapper une personne sans réel motif rolé play. Le Freekill est le fait de tuer une personne sans réel motif roléplay.</p>
+                        
+                        <hr>
+                        
+                        <!-- FREELOOT -->
+                        <h3>FREELOOT :</h3>
+                        <p>Action de dérober des items à un joueur sans scène RP ou suite à une scène HRP.</p>
+                        
+                        <hr>
+                        
+                        <!-- PAIN RP -->
+                        <h3>PAIN RP :</h3>
+                        <p>Action de jouer la douleur de votre personnage suite à une chute, un accident, ou autre.</p>
+                        
+                        <hr>
+                        
+                        <!-- FORCE RP -->
+                        <h3>FORCE RP :</h3>
+                        <p>Désigne le fait de forcer le Roleplay à aller dans votre sens.</p>
+                        
+                        <hr>
+                        
+                        <!-- WIN RP -->
+                        <h3>WIN RP :</h3>
+                        <p>Est le fait d’adopter un comportement qui n’est pas Fairplay.</p>
+                        
+                        <hr>
+                        
+                        <!-- COHÉRENCE RP -->
+                        <h3>COHÉRENCE RP :</h3>
+                        <p>Désigne le fait d’être cohérent dans ses choix et actions.<br>
+                        Par exemple : IRL il vous serait impossible de quitter un gang pour un autre dans un court laps de temps ou d’intégrer la LSPD après avoir fait de l’illégal dans une organisation reconnue.</p>
+                        
+                        <hr>
+                        
+                        <!-- CARKILL -->
+                        <h3>CARKILL :</h3>
+                        <p>Le carkill lui consiste à écraser volontairement un joueur sans raison viable, il est strictement interdit.</p>
+                        
+                        <hr>
+                        
+                        <!-- REVENGE KILL -->
+                        <h3>REVENGE KILL :</h3>
+                        <p>Est le fait de revenir sur l’endroit d’une scène dans le but de tuer une personne qui vous a elle-même tué auparavant.</p>
+                        
+                        <hr>
+                        
+                        <!-- COMA -->
+                        <h3>COMA :</h3>
+                        <p>Perte de connaissance totale mais passagère conduisant à un état d’amnésie temporaire des actions s’étant déroulée auparavant (soumis à réglementation).</p>
+                        
+                        <hr>
+                        
+                        <!-- MORT RP -->
+                        <h3>MORT RP :</h3>
+                        <p>Mort définitive de votre personnage. Celle-ci conduit à une suppression totale de l'avancée de votre personnage.<br>
+                        Néanmoins, si vous disposez d’objet ou services provenant de la boutique, ceux-ci vous seront remboursés IG.<br>
+                        La mort RP est soumise à réglementation.</p>
+                        
+                        <hr>
+                        
+                        <!-- LE /ME -->
+                        <h3>LE / ME :</h3>
+                        <p>Le / me est une fonction qui sert à décrire une caractéristique ou l’état de votre personnage ou une action consciente et/ou inconsciente qu’il effectue.</p>
+                    </div>
+                </section>
+
+                <!-- Section Règlement RP -->
+                <section class="reglement-section reglement">
+                    <h2>Règlement RP</h2>
+                    <div class="reglement-content">
+                        <!-- PRÉNOMS ET NOMS INTERDITS -->
+                        <h3>PRÉNOMS ET NOMS INTERDITS :</h3>
+                        <p>Vous n’avez pas le droit d’avoir le même <strong>prénom/nom</strong> qu’une célébrité, par exemple : Robert Downey Jr., Scarlett Johansson, etc… Il en va de même pour les personnages fictifs de séries/films/livres/animés.<br>
+                        Et ça, peu importe son écriture, exemple : Tony Starkque, Harri Poter, etc…<br>
+                        Même chose pour les noms humoristiques, marrants et irréels tels que : Al Cloque, Harry Cow, Jaune Attends etc…</p>
+                        
+                        <hr>
+                        
+                        <!-- LA COURTOISIE ENVERS AUTRUI -->
+                        <h3>LA COURTOISIE ENVERS AUTRUI :</h3>
+                        <p>Vous vous devez d’être courtois avec les gens, c’est une règle de civilité présente depuis des siècles.<br>
+                        Parlez aux individus d’une manière calme et courtoise.<br>
+                        La communication peut s’avérer une chose merveilleuse, menant facilement à la résolution de problèmes. Les insultes hors du contexte IC (et donc OOC) sont strictement interdites.<br>
+                        Toute forme de racisme ou d’homophobie est interdite sur le serveur, peu importe le contexte RP.</p>
+                        
+                        <hr>
+                        
+                        <!-- LES PROVOCATIONS NON ROLEPLAY -->
+                        <h3>LES PROVOCATIONS NON ROLEPLAY :</h3>
+                        <p>Il est interdit de provoquer de façon non-roleplay ou de façon inutile et répétée, des joueurs dans le but de créer des scènes. Ne provoquez des jeux sur des gens cadre de votre Roleplay.</p>
+                        
+                        <hr>
+                        
+                        <!-- LES GO PRO / CAMERAS / PHOTOS RP -->
+                        <h3>LES GO PRO / CAMERAS / PHOTOS RP :</h3>
+                        <p>Rappelez-vous que vous êtes dans un rôle Play et que prendre une photo sans sortir de téléphone ou d’appareil photo n’est pas RP. Donc si une personne prend une photo d’une autre sans rien sortir, qui pourrait la mettre dans l’embarras, celle-ci ne pourra pas être utilisée en RP (on doit voir le portable ouvert sur la photo, ou qu’on vous voit faire votre animation photo).<br>
+                        La seule exception, c’est pour prendre des photos de paysage ou de son personnage au bord de la plage, dans une piscine ou en haut d’une montagne, en gros, quand ce sont des photos kamboda.<br>
+                        C’est pareil pour la Go Pro. Vous n’allez pas filmer votre vie H24, si vous voulez vous servir d’une vidéo en RP, essayez d’être le plus réaliste possible, en disant par exemple : “J’installe ma go pro”, ou sortir votre téléphone et dire à haute voix “je lance un enregistrement vocal”.</p>
+                        
+                        <hr>
+                        
+                        <!-- VILLE/NORD (première partie) -->
+                        <h3>VILLE/NORD :</h3>
+                        <p>- Il est autorisé de braquer/tuer un joueur en ville en tenant compte du masse RP. De ce fait, un braquage minute est toléré dans les lieux fréquentés (hormis zones safes et leurs alentours ainsi que les magasins de vêtements, les supérettes, les tatoueurs et barbers).<br>
+                        Dans le cas où un braquage en ville s’effectue dans un lieu où le masse RP est à prendre en considération, il est primordial que la scène soit brève.<br>
+                        Egalement, vous avez la possibilité de braquer des joueurs qui viendraient vous provoquer/rôder devant la villa de votre gang.<br>
+                        Privilégiez néanmoins la discussion avant toute chose.<br>
+                        (Attention toutefois, ces pratiques vous exposent, en cas de signalement et d’intervention LSPD à des sanctions RP)<br>
+                        - Le port d’un masque et d’un gilet pare-balle en ville et en dehors de toute scène n’est pas toléré.</p>
+                        
+                        <!-- Suite de VILLE/NORD -->
+                        <p>- Le Nord est réputé moins contrôlé, il vous est donc possible de sortir des armes, de braquer ou de tirer sous conditions de raisons valables. (Les règles de sommation et d'utilisation des armes s'appliquent) - Exception faite de l'autoroute, des lieux surveillés (devant un commissariat, une banque, une prison...) ainsi que dans les diverses villes du nord, ... (liste non exhaustive) - Le massRP est à prendre en compte.</p>
+                        <p>Attention, ces exceptions dans le nord ne doivent pas servir à s’avantage ou avantager son organisation. (Exemple : Se tenir sur l’autoroute devant un point de drogue pour se servir du mass RP afin d’éviter de se faire braquer) → Win RP</p>
+                        <p>L’infraction à ces règles de principe vous exposera à un écart de votre équipement (seules les armes contrôles vous seront restituées) ainsi qu’à un bon temporaire ou permanent si clairement abusif.<br>
+                        En cas de écart, merci d’ouvrir un ticket pour récupérer vos armes. Un délai avant le remboursement peut vous être imposé.</p>
+                        
+                        <hr>
+                        
+                        <!-- ZONE SAFE (détaillée) -->
+                        <h3>ZONE SAFE :</h3>
+                        <p>Les Safe Zone (Zone où il est interdit de frapper, tirer, faire des actions illicites) sont :</p>
+                        <ul>
+                            <li>Commissariat de la LSPD</li>
+                            <li>Hôpital de la ville</li>
+                            <li>Garage central</li>
+                            <li>Concessionnaire</li>
+                            <li>Mécano (Benny’s)</li>
+                            <li>Interdiction de vous rendre dans une Safe Zone pendant une scène RP.</li>
+                            <li>Interdiction de carjack / free loot</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- LE VOL -->
+                        <h3>LE VOL :</h3>
+                        <p>Palier de vol maximum : Ce que détient la personne sur lui et par extension, dans son véhicule.</p>
+                        <ul>
+                            <li>Il est interdit de voler les armes (toutes catégories) d’un LSPD / LSMC.</li>
+                            <li>Il est interdit de faire sortir son véhicule à quelqu’un dans le but de piller son coffre et de forcer une maison (à moins d’en parler au Staff et d’avoir l’accord).</li>
+                            <li>Il est interdit de voler les clés d’un véhicule.</li>
+                            <li>Il n’est pas autorisé de faire vider un compte en banque.</li>
+                            <li>Voir spécifications supplémentaires dans la catégorie “POINTS CHAUDS”</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- LE COMA -->
+                        <h3>LE COMA :</h3>
+                        <p>Quelle que soit la raison du coma (blessure par balle, poing, famine, soif), les règles suivantes sont LES MÊMES :</p>
+                        <ul>
+                            <li>Sur une prise d’otage ou un braquage, une fois dans le coma et si aucune réanimation n’a pu être faite, ne revenez pas sur les lieux avant MINIMUM 15 MINS.</li>
+                            <li>Lorsque vous êtes dans le coma, vous n’avez plus la capacité de parler. Sont tolérés les gémissements.</li>
+                            <li>Si vous êtes réanimé par un médecin : Vous perdez la mémoire sur les <strong>15 minutes</strong> précédant le coma.</li>
+                            <li>Si vous vous réveillez à l’hôpital (Unité X/Paramédic) : Vous oubliez les <strong>2 dernières heures</strong> de la scène vous ayant mené au coma, vous êtes simplement conscient des blessures que vous avez (impact de balle, bosse sur la tête...).</li>
+                            <li>La déconnexion/reconnexion pour éviter la perte de stuff suite à un coma est STRICTEMENT INTERDITE.</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- POINTS CHAUDS -->
+                        <h3>POINTS CHAUDS :</h3>
+                        <ul>
+                            <li>Les règles générales de sommation et d'utilisation des armes s'appliquent sur ces points.</li>
+                            <li>Il est interdit de se rendre sur ces points dans un but autre que la collecte, le traitement ou la revente de drogue. Afin de prouver votre bonne foi, il vous sera alors demandé de rester sur le point pendant une durée minimale de 15 minutes en fermant, traitant, ou vendant la drogue correspondante.</li>
+                            <li>Les points chauds étant des lieux risqués, il est donc obligatoire pour vous de vous préparer à votre venue en ces lieux. C'est pourquoi, et afin de garder une cohérence R.P., il vous est donc impossible d'aller sur un autre point durant les 15 minutes suivant le départ de ce premier. (Ce délai ne s'applique pas si vous êtes dans la continuité de votre farming : Récolte > Traitement > Revente, mais il est cumulatif aux 15 premières minutes de farming.)</li>
+                            <li>Dans un but d'équilibre et de réalisme, le groupe étant le plus nombreux sur le point chaud en prend momentanément le contrôle et ce jusqu'à ce qu'un autre groupe vienne les déloger ou qu'ils partent d'eux même. Si vous vous retrouvez avec un nombre égalitaire de joueurs des deux côtés, la discussion sera à privilégier afin de trouver un terrain d'entente et éviter toute fusillade.</li>
+                            <li>Le groupe prenant le contrôle peut prendre la décision de faire travailler l'organisation rivale à son compte ou la laisser partir. Attention néanmoins, il faut jouer le rôle de braqueurs/braqués.</li>
+                            <li>Il est autorisé de dérober l'ensemble des objets, armes, et argent salé (sauf sur lui de revente pour l'argent sale) dont disposent les personnes présentes sur ces points. Vous y allez en connaissance de cause. La LSPD au cours de son activité de lutte contre le grand banditisme a bien entendu la possibilité de saisir l'ensemble des items, armes, et argent de tenus et/ou obtenus illégalement.</li>
+                            <li>En cas de non-coopération du groupe braqué, et suite à plusieurs sommations de la part du groupe braqueur il est autorisé de procéder à une exécution.</li>
+                            <li>Dans un but de fair play la drogue récoltée, conditionnée, ou vendue est réputée acquise. Vous ne pouvez donc pas la voler au groupe rival. Que ce soit sur eux, ou dans le véhicule qui sert de conteneur. (Règle applicable uniquement sur les points chauds et leurs alentours). Attention : Il est interdit de prendre un joueur en otage pour l'emmener hors du point chaud dans le but de dérober ses biens qu'il a sur lui ou dans son véhicule.</li>
+                            <li>La privatisation des circuits se fait en RP, si personne n'est présent sur le point pour le contrôler en permanence, d'autres organisations peuvent en tirer profit.</li>
+                            <li>Les civils ont la possibilité de se rendre sur ces points, cependant ils en acceptent les risques que ce genre de lieux engendre. S'ils se font braquer par un gang, ceux-ci peuvent demander à ce que les civils fassent pour leur compte, sans limite de temps, ni de quantité. Dès lors que le gang part du point, il dispose des otages à sa convenance (il peut donc les laisser partir comme les tuer). Il est admis, en cas de scène immédiate, de se servir de ces otages pour réaliser une scène supplémentaire.</li>
+                            <li>Les véhicules blindés (Classe A, Urus, Rs6, ...) sont formellement interdits sur les points chauds ainsi que les zones de braquage afin de ne pas avantager ceux les possédants et gagner en réalisme.</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- GUERRE DE TERRITOIRES (ZONES ROUGES) -->
+                        <h3>GUERRE DE TERRITOIRES (ZONES ROUGES) :</h3>
+                        
+                        <h4>I. Réglementation Guerre de territoires (zones rouges) :</h4>
+                        <ul>
+                            <li>Il est obligatoire d'appartenir à une organisation criminelle (gang, mafia, cartel, ...) pour participer aux guerres de territoire.</li>
+                            <li>Les attaquants doivent être un minimum de 4, présents devant le point, pour pouvoir lancer une attaque de territoire.</li>
+                            <li>Les défenseurs peuvent défendre le point tenu sans nombre minimum de participants.</li>
+                            <li>Il est obligatoire d'attendre la fin du timer, après lancement de la guerre de territoire, avant de tenter de capturer les points.</li>
+                            <li>En cas de coma, la réglementation générale s’applique (se référer à la partie “Coma” du règlement).</li>
+                            <li>Si votre organisation perd la guerre de territoire, il est interdit à l’ensemble de l’organisation de relancer une nouvelle guerre durant les 30 minutes qui suivent.</li>
+                            <li>Aucune alliance gang n’est autorisée.</li>
+                        </ul>
+                        
+                        <h4>II. Déroulement d’une attaque sur la zone rouge</h4>
+                        
+                        <h4>Conditions de lancement d’une attaque :</h4>
+                        <ul>
+                            <li>Une organisation souhaitant attaquer la zone rouge doit être composée d’au moins 4 membres présents sur place au moment du lancement.</li>
+                            <li>Si aucun gang n’occupe la zone rouge au moment de l’attaque, l’organisation peut initier l’événement immédiatement.</li>
+                        </ul>
+                        
+                        <h4>Début de l’attaque :</h4>
+                        <ul>
+                            <li>Une fois l’attaque lancée, un compte à rebours d’une minute est déclenché, accompagné d’une annonce globale à destination de tous les joueurs concernés.</li>
+                            <li>Le gang précédemment propriétaire de la zone est automatiquement notifié de l’attaque en cours. Ce gang peut se rendre sur place pour défendre sa position, sans restriction de nombre minimum de membres.</li>
+                        </ul>
+                        
+                        <h4>Confrontation et objectifs :</h4>
+                        <ul>
+                            <li>Une fois le compte à rebours terminé, les affrontements peuvent débuter.</li>
+                            <li>Si l’organisation attaquante parvient à capturer l’ensemble des points de contrôle, elle obtient l’accès à un coffre de récompenses (armes, objets divers, etc.).</li>
+                        </ul>
+                        
+                        <h4>Présence d’un gang au moment de l’attaque :</h4>
+                        <ul>
+                            <li>Si un gang est déjà présent dans la zone au moment où une autre organisation souhaite lancer l’attaque, des négociations peuvent être engagées entre les deux parties.</li>
+                            <li>Si l’attaque est confirmée, un compte à rebours d’une minute débute avec l’annonce : "La guerre commence dans 1 minute."</li>
+                        </ul>
+                        
+                        <h4>Durant cette minute :</h4>
+                        <ul>
+                            <li>Aucune action offensive n’est autorisée (aucun tir ne peut être effectué, que ce soit par les attaquants ou les défenseurs).</li>
+                            <li>Les attaquants n’ont pas le droit d’entrer dans la zone rouge ni d’interagir avec les points de contrôle.</li>
+                        </ul>
+                        
+                        <h4>Phase de combat :</h4>
+                        <ul>
+                            <li>À l’issue de la minute de préparation, le combat peut commencer.</li>
+                            <li>Les deux groupes s’affrontent pour le contrôle total de la zone.</li>
+                            <li>L’organisation victorieuse pourra accéder au coffre de récompenses mis en jeu.</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- RÈGLES DE SOMMATION -->
+                        <h3>RÈGLES DE SOMMATION :</h3>
+                        <p><strong>Définition de "sommation" :</strong> Avertissement, mise en demeure avant un recours à la force.</p>
+                        <p><strong>Définition de "tir de sommation" :</strong> Un coup de semonce ou tir de sommation est un tir d'artillerie ou d'arme à feu réalisé en vue d'intimider un adversaire sans lui porter de dégâts physiques.</p>
+                        <p>Dans le but de créer de belles scènes, il est préférable de privilégier l'utilisation de sommations dans le but d'intimider le groupement adverse. Le recours à un tir ciblé sur un autre joueur doit se faire en dernier recours et doit avoir pour destination de blesser la personne et non de la tuer.</p>
+                        
+                        <hr>
+                        
+                        <!-- UTILISATION DES ARMES -->
+                        <h3>UTILISATION DES ARMES :</h3>
+                        <ul>
+                            <li>Que ce soit un pistolet, un revolver, une arme automatique, d'assaut ou un sniper, demandent une grande adresse afin de réussir un tir précis. Par conséquent, il vous est demandé de garder une position stationnaire ou un déplacement lent lorsque vous tirez pour toucher une personne. (Cette règle ne s'applique pas lors de tir de sommation ayant pour but d'intimider)</li>
+                            <li>Vous devez faire preuve de cohérence dans l'utilisation de vos armes, pas de tir longue distance au pistolet, ou de tir au corps à corps avec un fusil de précision. Il est mis à disposition des armes de corps à corps (armes blanches), courtes distances 0 à 50m (pistolet, UZI), moyenne distance 50 à 100m (SMG d'assaut), longue distance 100 à 400m (Mousquet / AK-47), et très longue distance 400m et + (fusil de précision) - Distances indiquées à titre indicatif.</li>
+                            <li>Précisions supplémentaires concernant le fusil de précision : Étant donné que cette arme est une arme longue distance, celle-ci demande une grande adresse pour réussir un tir, par conséquent le tir stationnaire est OBLIGATOIRE ! Prendre un tir longue distance sans négociation au plus près par vos collègues est synonyme d'aucun fairplay et sera considéré comme un freekill. Vous avez l'autorisation de tirer dans le cas où la négociation tourne mal pour vos collègues. Chaque tir doit être espacé de plusieurs secondes avant de tenter un nouveau tir afin que vous ayez le temps de compenser le recul, de désengager votre épaule, réarmer, répéter votre arme et enfin remettre en joue votre cible.</li>
+                            <li>L'utilisation de roulades lors d'un gunfight est totalement interdite, puisque non RP. Privilégiez celles-ci pour des déplacements rapides et furtifs.</li>
+                            <li>Le fait de faire des gauche/droite afin d'éviter les balles adverses est interdit.</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- UTILISATION DES VÉHICULES -->
+                        <h3>UTILISATION DES VÉHICULES :</h3>
+                        <ul>
+                            <li>L’ensemble du parc auto/moto peut circuler sur les routes.</li>
+                            <li>Lorsque vous souhaitez aller sur des chemins de terre, couper à travers champs, grimper sur des massifs rocheux, seuls les véhicules de type tous terrains sont autorisés (4x4, moto de cross, quad).</li>
+                            <li>L’utilisation de véhicules dans des endroits inappropriés sera considéré comme du power gaming et sera sanctionné.</li>
+                            <li>L’utilisation de véhicules de type 4x4 ou autre ne vous autorise pas à faire des sauts de plusieurs mètres de haut.</li>
+                            <li>L’utilisation de voitures blindées (Classe A, Urus, R56, Rumpo…) sur les points chauds/descentes et braquages de supérettes, cambriolages, ou braquages de banques sera considéré comme un non-respect des règles et donc sanctionnable.</li>
+                            <li>L’utilisation de voitures "imports" (voiture acquises via la boutique) ne doit pas procurer d’avantage particulier lors d’une scène. Si vous faites une course poursuite avec la LSPD par exemple, vous devez adapter votre vitesse pour rendre la scène réaliste et laisser la chance aux autres acteurs de pouvoir la jouer. Idem concernant certaines catégories de véhicules du concessionnaire : Une super sportive doit être aussi rapide que vous, etc…</li>
+                            <li>Les hélicoptères et les avions de tourisme ne sont pas autorisés à voler à basse altitude en ville, et encore moins atterrir dans des lieux non propices à cet effet. (Exception faite pour les hélicoptère de la LSPD et des EMS en cas de nécessité et suite à intervention.)</li>
+                            <li>Il est interdit de se rendre sur des points chauds à l’aide d’un hélicoptère ou d’un avion.</li>
+                        </ul>
+                        
+                        <hr>
+                        
+                        <!-- ÉCONOMIE -->
+                        <h3>ÉCONOMIE :</h3>
+                        <p>L’économie du serveur n’a pas pour vocation le réalisme. Les sommes gagnées au cours de votre progression en ville peuvent donc être très importantes.</p>
+                        <p>De ce fait, et pour préserver l’équité des chances de chacun ainsi que la cohérence RP, il est interdit qu’un joueur disposant de grands moyens (personnels, professionnels, …) offre gracieusement (ou vende à un prix ne reflétant pas la valeur réelle) et en masse, de l’argent, des objets ou des véhicules à d’autres joueurs. Il vous est donc possible de façon RP d’offrir de l’argent, un véhicule, etc… à un de vos proches, mais pas de le faire en masse sans cohérence RP.</p>
+                        <p>Tout comportement pouvant aller à l’encontre de la préservation de l’économie du serveur sera sanctionné à la libre interprétation des fondateurs, pouvant aller du simple rappel à l’ordre, au bannissement permanent du ou des joueurs s’étant livrés à ce genre de pratiques. Les items ou argent donnés seront bien entendu supprimés.</p>
+                        
+                        <hr>
+
+                        <!-- RESSOURCES LEGALES ET ILLEGALES -->
+                        <h3>RESSOURCES LEGALES ET ILLEGALES :</h3>
+                        <ul>
+                            <li><strong>Illégal</strong> : Il est INTERDIT d’aller sur les points illégaux en hélico/avions, ou dans un véhicule de service (exemple : Taxi, Camion, etc.). Néanmoins l’utilisation d’un hélicoptère est possible dans le cas d’un repérage en altitude.</li>
+                            <li><strong>Légal</strong> : Il est OBLIGATOIRE pour vous d’utiliser votre véhicule de service.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- GROUPES ET ENTREPRISES -->
+                        <h3>GROUPES ET ENTREPRISES :</h3>
+                        <ul>
+                            <li>Une entreprise peut être au maximum composée de 18 personnes sauf service d’urgences qui eux ne possèdent pas de limite de membres. La société de mécanique et le concessionnaire quant à elles possèdent une limite de 21 personnes afin de proposer un service complet et permanent à l’ensemble des citoyens. Ce quantitatif de joueurs comprend le patron et le co-patron.</li>
+                            <li>Un groupe/gang/cartel/vêtement peut être composé au maximum de 21 personnes dont maximum d’un patron et d’un co-patron.</li>
+                            <li>Toutes alliances entre gangs sont interdites, uniquement les rêves sont acceptées.</li>
+                            <li>Toute aide extérieure à une organisation illégale est considérée comme de l’incohérence RP. Ceci n’est donc pas accepté. (Vous êtes réputé être un réseau développé, inutile donc d’avoir besoin de l’appui d’un tiers extérieur à l’organisation)</li>
+                            <li>L’emploi de mercenaires est également interdit.</li>
+                            <li>Au-delà et sans accord du staff le groupe sera dissous et toutes actions entreprises (braquage, mort RP etc.) seront purement et simplement annulées. Nous vous remercions d’être vigilant à ce niveau là…</li>
+                            <li>Vous ne pouvez pas être PDG de plus de 2 Entreprises/Groups Illégals.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- ENTREPRISES -->
+                        <h3>ENTREPRISES :</h3>
+                        <ul>
+                            <li>Les salariés de chaque entreprise présentent en ville doivent pouvoir travailler dans les meilleures conditions possibles. C’est pourquoi il est interdit, sauf scène le nécessitant, de procéder à un enlèvement d’un travailleur identifié, de voler sa voiture de fonction ou le fruit de son travail.</li>
+                            <li>Un travailleur peut être identifié de par sa tenue, de par son véhicule, ou tout autre moyen permettant de faire une distinction visuelle y compris l’emplacement de son lieu de travail.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- PECHE -->
+                        <h3>PECHE :</h3>
+                        <ul>
+                            <li>Il est interdit de se rendre sur les zones de pêche dans le but de braquer les joueurs pratiquant cette activité, sauf scène à nécessité. Vous ne pouvez donc pas vous rendre sur ces zones dans l’intention d’y trouver des otages pour une scène à venir. Cette règle vise à permettre à chacun de profiter pleinement des activités qu’il apprécie sur le serveur.</li>
+                            <li>Exception faite pour les points se trouvant sur Cayo Périco où règne Illégalité.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- LSMC LSPD -->
+                        <h3>LSMC LSPD :</h3>
+                        <ul>
+                            <li>Les salariés du LSMC et LSPD doivent se plier aux règles qui leurs sont expliquées lors de l’entrée au sein de la société.</li>
+                            <li>Les salariés du LSMC sont autorisés à disposer d’une arme de service réputée non létale (tazer) afin de pouvoir se défendre en cas de nécessité.</li>
+                            <li>Il est formellement interdit aux salariés du LSMC ou du LSPD d’appartenir à un groupe ou organisation impliqué dans un réseau illégal.</li>
+                            <li>Dans le cadre d’une infiltration de la LSPD dans un groupe travaillant dans l’illégal, il est obligatoire d’en faire la demande en créant un dossier expliquant les raisons et motivations. Cette infiltration sera possible suite à l’acceptation d’un staff.</li>
+                            <li>Il est interdit aux salariés du LSMC ou du LSPD de faire le commerce de matériel médical ou matériel militaire / de défense personnelle (Tazer). Si nous découvrons que vous êtes en possession d’un objet provenant de ces deux services, nous les récupérerons et aucun remboursement ne sera effectué. Exception faite pour l’approvisionnement d’arme de défense personnelle (Tazer) entre la LSPD et les EMS.</li>
+                            <li>Il est interdit de détourner un LSMC ou un LSPD de son matériel médical ou de ses armes.</li>
+                            <li>Il est interdit d’empêcher un salarié du LSMC de faire son travail ou de le corrompre pour qu’il ne réanime pas une personne ou un groupe de personnes.</li>
+                            <li>Il est interdit de voler le matériel médical et armes que possèdent un LSMC ou LSPD.</li>
+                            <li>Il est interdit de voler un véhicule de service du LSMC ou du LSPD (sauf scène le nécessitant), ainsi que le contenu de son coffre.</li>
+                            <li>Liste des armes LSMC : Tazer</li>
+                            <li>Liste des armes LSPD : Matraque, Tazer, Pistolets de combat, Fusil avancé, Fusil à pompe (Équipements compris) - Armes achetables sur la boutique : ADP, Fusil de sniper lourd, Fusil à pompe d’assaut, Revolver MKII, Revolver Navy, (Équipement compris)</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- GANG/MAFIA/CARTEL -->
+                        <h3>GANG/MAFIA/CARTEL :</h3>
+                        <ul>
+                            <li>Afin de garder une cohérence RP, il vous est imposé de respecter un délai de 48h entre le départ de votre organisation actuelle et l’entrée dans la nouvelle organisation.</li>
+                            <li>Ce départ peut entraîner sous condition de dossier accepté une demande de mort RP à votre encontre de la part de votre ancienne organisation.</li>
+                            <li>Le contraire est possible (Légal vers illégal) en respectant un délai minimum de 48 heures entre votre démission et l’entrée dans votre nouvelle organisation. À titre d’exemple, si vous êtes reconnu, vous pouvez être considéré comme une taupe au sein de l’organisation. Une mort RP pourrait alors être demandée à votre encontre.</li>
+                            <li>Pour acquérir une organisation officielle, deux possibilités s’offrent à vous. Soit via dossier pour l’un des trois gangs historiques de la ville (voir “repère de gangs historiques”) sous conditions que l’un des trois est disponible ou en passant par la case boutique (vous aurez la possibilité de choisir le nom, l’emplacement et les couleurs de votre organisation sous réserve que ceux-ci soient libres).</li>
+                            <li>Les organisations non officielles ne sont pas tolérées sur le serveur étant donné que nous ne pouvons pas avoir de contrôle sur celles-ci (aucune liste de membre, aucun contrôle du nombre de joueurs au sein de l’organisation…).</li>
+                            <li>Les organisations historiques sont accessibles uniquement sous dossier. Il n’est donc pas possible de les acheter.</li>
+                            <li>Le vol d’armes dans le coffre du gang est totalement interdit, vous devez garder une cohérence dans vos actes. En cas de vol et suivant l’ampleur de celui-ci, un ban temporaire ou à durée indéterminée (jusqu’à restitution de/des objets) peut vous être appliqué. Vous vous exposez en plus de précédente sanction administrative à la possibilité de vous faire mort RP par votre ancienne organisation.</li>
+                            <li>Dans le cadre où nous jugeons que des sanctions doivent être appliquées mais que nous ne sommes pas en mesure d’identifier précisément les personnes, se sont les patrons des différentes organisations et entreprises qui en subiront les conséquences. Pour ce faire, nous nous référerons à vos tenues (il vous est demandé d’avoir une tenue officielle, identique pour chaque membre) afin de pouvoir identifier l’organisation qui doit être sanctionnée. À vous, les patrons, de gérer vos recrutements pour que votre groupe soit le plus RP possible. L’appropriation d’une tenue qui n’est pas la vôtre, dans le but de nuire à une autre organisation, sera sanctionnée d’un ban permanent.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- DESCENTE SUR UNE ORGANISATION RIVALE -->
+                        <h3>DESCENTE SUR UNE ORGANISATION RIVALE :</h3>
+                        <ul>
+                            <li>Toute descente doit être au préalable acceptée par l’équipe de Révolution RP au travers du dossier descente : <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTr2xvhWYfMDwOqLsho96r_CfYHMzSSUyw7zB9QOb5JNPkSO/viewform?usp=pp_url" target="_blank">https://docs.google.com/forms/d/e/1FAIpQLSeTr2xvhWYfMDwOqLsho96r_CfYHMzSSUyw7zB9QOb5JNPkSO/viewform?usp=pp_url</a></li>
+                            <li>Ce dossier doit être fait au minimum 4H avant l’heure de la descente afin de vous laisser le temps de vous préparer et que le staff analyse votre demande.</li>
+                            <li>Selon votre demande, l’organisation cible peut être prévenue 20 minutes avant votre descente ou ne pas être prévenue pour garder l’effet de surprise.</li>
+                            <li>Lors de la descente, un minimum de 6 personnes doit être présente dans l’équipe attaquante. Le maximum étant le nombre de personnes maximales dans chaque organisation, soit 18.</li>
+                            <li>Lors d’une descente, l’organisation étant en défense n’a pas le droit de se trouver en dehors de sa villa ou de son quartier si ce n’est dans une périphérie proche.</li>
+                            <li>Un délai de 24H doit être tenu entre la fin de votre descente et la descente suivante afin de garder une cohérence RP. Certains d’entre vous doivent se remettre de lourdes blessures.</li>
+                            <li>Dans le cadre où lors de votre descente est non prévenue, les joueurs de l’organisation adverse ne sont pas présents, la descente aura pour réputation d’avoir eu lieu. Le délai de 24h avec la prochaine sera de mise.</li>
+                            <li>Il est interdit de se rendre sur les lieux d’une descente en héroïsme.</li>
+                            <li>L’utilisation de fusil de précision est totalement interdite sauf dans le cas où la personne agit en tant qu’éclaireur. (Annonce d’informations sur la position ou les déplacements adverses.)</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- ENLEVEMENT D'AGENTS LSPD / ENQUÊTE LSPD (mise en fédérale) -->
+                        <h3>ENLEVEMENT D'AGENTS LSPD / ENQUÊTE LSPD (mise en fédérale) :</h3>
+                        <p>Tout enlèvement d'un ou plusieurs membres de la LSPD doit se faire sous conditions de raisons variables. Ces actions mèneront forcément à des enquêtes sur vous, votre entourage, etc... mettant par conséquent en péril la pérennité de votre organisation et des relations que vous pouvez avoir. De ce fait, les enlèvements doivent être effectués méthodiquement et avec parcimonie sans limitation de nombre d'agents kidnappés (à vous d'être cohérents) mais limités à deux scènes de ce type par semaine pour chaque organisation.</p>
+                        <p>Ces scènes ne doivent pas être réalisées dans le but d'obtenir une rançon, celle-ci n'étant que la conséquence de l'enlèvement et de la négociation qui en découle. Elles ne sont pas obligatoires dans le processus de négoce, vous pouvez avoir d'autres revendications.</p>
+                        <p>Ces revendications, de part leurs nature, peuvent être soumises à l'approbation de l'administration lors de la scène elle-même si les négociateurs de la LSPD, les directeurs, ou leurs représentants trouvent que celles-ci sont disproportionnées ou entrent en infraction avec le règlement ou la cohérence RP. Dans le cadre ou celles-ci sont cohérentes et acceptées, alors la scène se poursuit. Dans le cas contraire, nous vous demanderons de revoir vos revendications. Si vous n'êtes pas en mesure d'en trouver des cohérentes, alors la scène sera tout simplement annulée et les patrons de l'organisation seront alors sanctionnés pour incohérence RP.</p>
+                        <p>Dans le cas où les revendications sont acceptées par la LSPD ou l'administration, alors la scène se doit être jouée de bout en bout. Sans quoi, les récalcitrants se verront sanctionnés.</p>
+                        <p>Ces scènes, même gagnées par le groupe illégal, peuvent découler sur des enquêtes LSPD qui pourront conduire à la mise en fédérale des protagonistes. À vous de ne pas laisser d'indice sur votre identité, ou à la LSPD de bien négocier pour avoir les informations nécessaires.</p>
+                        <p>Attention, vos termes de gangs sont catalogués et réputés officiels, par conséquent il en va de soi, que celles-ci sont des preuves de votre appartenance à une organisation. Privilégiez donc les temps de braquages.</p>
+                        <p>Pour les gangs : Un membre du staff peut être en mesure de vous demander de vous identifier afin de reconnaître le groupe illégal peu importe le moment de la scène. Sans que cette demande d'information n'interfère dans celle-ci. Cette information à pour but d'identifier le groupe au sein de l'administration. Bien entendu, celle-ci ne sera pas divulguée et les membres du staff faisant partie de la LSPD ne pourront s'en servir.</p>
+                        
+                        <p>Enfin, à partir de ce jour, pour les propriétaires de pack gang. Ceux-ci se verront delete en cas de fédérale à vie ou de mort RP pour les patrons de l'organisation (en plus du whype personnel) à la suite d'une enquête policière ou d'une mort RP, acceptée préalablement par l'équipe d'administration.</p>
+                        <p>Ces scènes prévues à l'avance ne peuvent être substituées. Par conséquent, en cas d'absence (hormis prévenue en HRP et donc reportée) d'un des mis enfédérales à vie lors d'une descente LSPD ou de la personne concernée par la mort RP, ceux-ci seront tout de même considérés comme emprisonnés à vie, ou mort et un whype pour chacun d'eux sera effectué.</p>
+                        <p>Si l'enquête LSPD conclut à ce que d'autres joueurs, en plus des patrons, doivent être sanctionnés pour des motifs évoqués dans le dossier, sans qu'une fédérale à vie soit applicable ou appliquée, alors l'équipe d'administration appliquerait sous la forme d'un jail (mise en prison) ou d'un barrisseur temporaire pour motif "fédérale" la sanction préalablement évoquée dans le dossier LSPD.</p>
+                        <p>Pour les patrons ayant acheté leurs organisations, celles-ci seront recréées après suppressions avec un nouveau nom. L'emplacement sera toutefois conservé. (Du fait que le nombre de villas, quartiers, autres, soient limités).</p>
+                        <p>Vous aurez alors pour devoir de repartir à zéro avec votre nouveau personnage, et votre nouvelle organisation.</p>
+                        <p>Si vos agissements, dans vos recrutements ou actions laissent à penser que vous faites du méta gaming, alors vous serez sanctionnés en conséquence.</p>
+
+                        <hr>
+
+                        <!-- REGLEMENT CONCERNANT LES BRACQUAGES -->
+                        <h3>REGLEMENT CONCERNANT LES BRACQUAGES DE SUPÉRETTES/BANQUES/BIJOUTERIES ET PRISE D’OTAGE/Etc :</h3>
+                        <ul>
+                            <li>Attendre au moins 30 minutes après le reboot avant de lancer un braquage ou un cambriolage.</li>
+                            <li>Maximum 5 pour un braquage de Supérette.</li>
+                            <li>Un seul braquage de supérette, cambriolages … possible pour le groupe par heure.</li>
+                            <li>Être au minimum un groupe de 4 et maximum 15 pour un braquage de Banque/Bijouterie et avoir au minimum 3 otages.</li>
+                            <li>Les braquages de la billetterie nécessitent d’avoir 5 otages et d’être à minima 8 braqueurs et maximum 21 (effectif total du gang).</li>
+                            <li>Un seul braquage de banque/bijouterie possible pour le groupe en 24h.</li>
+                            <li>Il est interdit de se rendre dans une banque ou une supérette dans le but de déposer/retirer de l’argent ou d’acheter des provisions lorsque celle-ci est déjà attaquée, il est également interdit de se joindre aux assaillants si vous ne faites pas partie du groupe rebelle qui attaque la banque ou la supérette.</li>
+                            <li>Il est interdit de se rendre sur une scène commencée dans le but de contrebrouillardisation en place. Exemple : un groupe réalise un braquage de banque. Il est alors interdit à tout autre joueur de rentrer dans cette dernière dans le but de braquer le premier groupe. Il faut considérer que dès lors que le braquage commence, les forces de l’ordre sont présentes sur les lieux et il est donc impossible pour quiconque de rentrer dans la banque en question.</li>
+                            <li>Il est interdit de tirer un quelconque avantage lié à l’utilisation d’une voiture ou moto provenant de la boutique lors des braquages. Vous devez prendre en considération que la police dispose d’autant de moyens que vous et que donc ils sont aussi rapides que vous. (À vous de brûler votre vitesse pour que celle-ci soit pas disproportionnée par rapport à la scène.)</li>
+                            <li>Lors des braquages de banques et de la fabrique de billets ainsi que des bijouteries, vous devez prendre en compte le massrap des forces de l’ordre. Considérez donc, dans vos agissements, vos plans et vos négociations que des groupes d’intervention voire l’armée est dépêchée sur place et que vous êtes cernés. Il n’est par conséquent plus possible de prendre l’avantage grâce au manque de LSPD pour prendre la fuite par derrière, etc… Cela a pour but de rétablir une cohérence RP et un fair-play entre les gangs, mafia, cartel, … et la LSPD. Dans le cadre où au lieu de LSPD n’intervient sur votre scène, jouez la comme s’ils étaient là. Toute entorse à cette nouvelle règle sera considérée comme un NRR et sera sanctionnée de 48H de ban.</li>
+                            <li>Si abus de votre part et non-respect des règles, nous serons dans l’obligation de vous sanctionner ! Nous vous remercions pour votre coopération et votre compréhension.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- PRISON FEDERALE -->
+                        <h3>PRISON FEDERALE :</h3>
+                        <p>Comme son nom l'indique, c'est une prison de haute sécurité contrôlée et gérée par le gouvernement Américain et plus précisément par l'État de San Andreas.<br>
+                        Cette prison étant inspirée de la réelle prison fédérale de haute sécurité de Victorville en Californie.</p>
+                        <p>Comme dans toutes prisons de haute sécurité, l'ensemble de vos effets personnels vous sont retirés lors de votre entrée dans la prison, et une tenue de prisonnier vous est imposée. La prison est gardée par des surveillants pénitentiaires qui sont en général disposés un peu partout dans la prison ainsi que sur les miradors qu'aborde la prison lorsque vous êtes dans la cour.<br>
+                        Par conséquent, si vous prenez en compte le mass RP, vous êtes surveillés comme le lait sur le feu. Impossible de commettre un acte illicite sans que les dizaines de caméras et surveillants vous voient et que vous en payiez les conséquences directes en prenant une peine plus lourde.<br>
+                        Toujours en prenant en compte le massRP, vous êtes un prisonnier parmi plusieurs centaines, même s'il est 4h du matin et que vous êtes "physiquement" tout seul.</p>
+                        <p>De ce fait, toute personne remettant ses habits de civil au sein de la prison, utilisant son téléphone portable ou tout autre appareil (radio, ...), sortant une arme (blanche ou à feu), frappant ou tuant à main nue ou avec une arme se verra sanctionnée par l'équipe administrative.<br>
+                        Ces sanctions peuvent aller du simple prolongement de votre peine de prison, au bannissement temporaire ou définitif en fonction des actes commis.</p>
+                        <p><strong>A. Les restrictions concernant l’utilisation des armes, ainsi que pour les actions violentes sont applicables tout autour de la prison. Il n’est donc pas possible de tirer sur quelqu’un devant la prison, de le taper, etc.</strong></p>
+
+                        <hr>
+
+                        <!-- REPRISE DE GANGS HISTORIQUES -->
+                        <h3>REPRISE DE GANGS HISTORIQUES - Familles - Ballas - Vagos (SOUS DOSSIER) :</h3>
+                        <ul>
+                            <li>Dans le cadre où une organisation est vacante de tout patron, il vous est possible de demander à reprendre le lead de celle-ci. Pour ce faire, nous vous demanderons un dossier COMPLET et de QUALITE, comprenant votre background, vos motivations RP, vers quoi vous allez amener l'organisation, comment vous allez le faire, avec quels moyens, avec qui etc… (Liste non exhaustive) Ce dossier est à nous faire parvenir via un ticket dans #besoin d’aide.</li>
+                            <li>À minima il vous sera demandé un âge minimum de 16 ans, des kilos "propres" (pas de bans intempestifs) et de disposer d'un groupe d'au moins 8 personnes entrant dans ces mêmes critères.</li>
+                            <li>Ce dossier sera soumis à l'acceptation des staffs.</li>
+                            <li>Toutes autres organisations que celles précédemment citées ne sont accessibles que via l'achat du pack gang sur la boutique.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- MORT RP -->
+                        <h3>MORT RP :</h3>
+                        <p>Pour se faire, une mort RP est obligatoirement soumise à l’accord de l’équipe Révolution RP.<br>
+                        Vous êtes donc dans l’obligation de créer un dossier de mort RP sous forme de Gdoc et de nous le faire parvenir à minima 24H avant l’heure de l’ultimatum afin que nous puissions analyser votre demande et recueillir certains éléments.</p>
+                        <p>Celui-ci doit contenir les éléments suivants à minima :</p>
+                        <ul>
+                            <li>Présentation RP de la cible</li>
+                            <li>Raison de la mort RP (Il faut toujours des raisons valables, une simple menace ne justifie pas une mort RP)</li>
+                            <li>Déroulement de la scène d’ultimatum (Il est obligatoire de réaliser cette scène afin de mettre en garde votre cible sur vos intentions)</li>
+                            <li>Porte de sortie cohérente pour la cible (Afin que la cible puisse échapper à la mort RP, il vous est demandé obligatoirement de lui laisser une porte de sortie. Par exemple une somme d’argent à remettre dans un certain délai)</li>
+                            <li>Déroulement de la scène conduisant à la mort RP. (Dans le cadre où l’accord préalable n’a pas été respecté)</li>
+                        </ul>
+                        <p>Une fois la scène d’ultimatum faite, si la cible décide de ne pas se soumettre à l’ultimatum, la mort RP peut avoir lieu.</p>
+                        <p>Si la cible respecte les termes de l’ultimatum, la mort RP n’a pas lieu et le RP reprend normalement. Dans le cas où la mort RP est effectuée, votre compte sera banni temporairement jusqu’à ce que la remise à zéro de votre personnage ait lieu. (Délai de 24 à 48 heures).</p>
+                        <p>Pour vous faciliter la tâche, nous vous avons mis un dossier à remplir à l’adresse suivante :<br>
+                        <a href="https://docs.google.com/forms/d/19-qo1BS65KrHw1JLRA0OBbYUB_AkKXsaN0aiMPT1q-sViewform?edit_requested=true" target="_blank">https://docs.google.com/forms/d/19-qo1BS65KrHw1JLRA0OBbYUB_AkKXsaN0aiMPT1q-sViewform?edit_requested=true</a></p>
+                        <p>Nous privilégions toutefois les dossiers réalisés par vous même.</p>
+                        <p>Les achats provenant de la boutique (Armes contributeur, voitures, gangs, entreprises…) vous seront bien entendu restitués.</p>
+                        <p>Néanmoins les armes et items contenus dans les packs ne seront pas remboursés puisque impossible d’en attester la provenance. (Armes autres que celles contributrices, menottes, pains, eaux…)</p>
+
+                        <hr>
+
+                        <!-- BOUTIQUE -->
+                        <h3>BOUTIQUE : (MERCI DE BIEN LIRE LES CONDITIONS GENERALES DE VENTE DE TEBEX ET LE REGLEMENT DU SERVEUR AVANT TOUT ACHAT)</h3>
+                        <p>La seule boutique officielle du serveur se trouve au lieu suivant : <a href="http://shop.rev-rp.fr" target="_blank">http://shop.rev-rp.fr</a>. Aucun autre moyen ne doit être utilisé par les joueurs pour acquérir, en argent réel, un quelconque objet, avantage, ou service, qu’il provienne directement du jeu ou de la boutique. Toute entorse à cette règle entraînera pour le vendeur et l’acheteur le bannissement permanent de son compte et l’acheteur se verra retirer le bien acquis.</p>
+                        <ul>
+                            <li>La boutique de Révolution RP est automatique. C’est-à-dire que la livraison de l’ensemble des objets ayant pour indication "Cet achat est entièrement automatique" vous sera faite sans intervention humaine de façon quasi instantanée.</li>
+                            <li>Certains packs nécessitent encore intervention des staffs. Ils sont indiqués sur la boutique par l’indication : "Ce pack n’est pas un achat automatique". Il vous faudra alors ouvrir un ticket et présenter les preuves de votre achat. Un staff se chargera après vérification de la livraison de votre achat.</li>
+                            <li>Tout achat effectué sur la boutique Révolution RP est buqué, nous avons donc la possibilité de retracer vos achats à tout moment.</li>
+                            <li>Vos achats sont liés à votre licence de jeu, par conséquent si vous changez de licence, aucune restitution d’objet ou service ne sera effectuée.</li>
+                            <li>Il est interdit de céder peu importe la manière (donc, échange, vente, prêt) et la monnaie d’échange (argent IG ou IRL) des objets ou services provenant de la boutique que ce soit Gang / Voiture / Armes ou Entreprise (Liste non exhaustive et évolutive en fonction des ajouts boutiques).</li>
+                            <li>Tout achat seul ou cumulé dont le montant atteint la somme de 25.00 euros, vous donne droit au grade honorifique “Contributeur” sur le discord principal de Révolution. Pour bénéficier de ce grade, vous devez en faire la demande via un ticket et nous faire parvenir les preuves de vos achats à défaut votre nom Steam.</li>
+                            <li>Concernant les entreprises et les gangs, ceux-ci lui-même titre que l’ensemble des objets et services provenants de la boutique, sont liés au compte. Par conséquent un patron s’absentant pour une durée indéterminée ou définitive doit en faire part à l’Équipe Révolution et licencier la totalité de ces membres avant son départ (Dans le cas contraire, le staff s’occupera de le faire). Ces mesures sont prises dans le but d’empêcher tout abus durant votre absence. De même, il est interdit pour vous d’être dérangé dans votre propre organisation car de ce fait vous n’aurez plus les liens pouvoir pour contrôler votre gang ou entreprise en cas d’abus d’autres joueurs de l’organisation.</li>
+                            <li>Si vous prenez la décision d’enfreindre le règlement et que nous nous en apercevons, nous récupérerons le bien cédé, au renouvellement de notre effet.</li>
+                            <li>Si vous prenez la décision d’enfreindre le règlement vis-à-vis de la cession d’objet boutique et que vous vous faites amputer, Révolution RP se décharge de toute responsabilité.</li>
+                            <li>Selon les termes de vente de Tebex, par destination de Révolution RP, toute personne bannie ne sera pas remboursée de son argent. C’est à vous de prendre vos responsabilités.</li>
+                            <li>Tout bannissement permanent de votre licence de jeu avéré entraînera le « whype » (suppression de votre avancée, comprenant items, véhicules, argent…) y compris vos achats (objets et services) effectués sur la boutique (les détenteurs de gangs et d’entreprises verront eux-ci supprimés du serveur). L’ensemble de votre avancée et des vos achats ne vous seront pas remboursés en cas de débâtons mis en œuvre d’administration s’est glissée dans votre sanction.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- NOTA BENE -->
+                        <h3>Nota Bene :</h3>
+                        <ul>
+                            <li>Nous déconseillons très fortement l’achat groupé (collecte de fonds entre joueurs pour acquérir un item / service de la boutique ou des enchères). En cas de bannissement du joueur qui a procédé à l’achat, l’item ou le service sera perdu sans qu’il n’y ait possibilité de le récupérer.</li>
+                            <li>Nous déconseillons également l’achat de services à appliquer sur un achat qui ne vous appartient pas. (Exemple : Pack de placement de gang, si le gang ne vous appartient pas)</li>
+                            <li>En cas de bannissement du patron officiel (l’acquéreur du pack) le gang sera supprimé du serveur, et le déplacement perdu.</li>
+                            <li>Par extension aux conditions générales de vente, nous déconseillons d’accepter qu’un joueur vous paye un item ou service dans la boutique. Du fait que l’item soit logué sur la licence de jeu de livraison, en cas de litige non justifié du paiement par l’acheteur, votre licence sera également banniée. Si vous acceptez le paiement, vous acceptez également les conséquences que cet achat implique.</li>
+                        </ul>
+                        <p>En cas de problème lors de la livraison de votre produit ou service provenant de la boutique, veuillez ouvrir un ticket dans "SAV Boutique" sur le discord général de Révolution RP.</p>
+                        <p>Tout litige non justifié, et/ou avant d’avoir tenté de résoudre le problème de réception via la procédure citée ci-dessus, entraînera de ce fait le bannissement permanent de votre licence de jeu sur notre serveur.</p>
+
+                        <hr>
+
+                        <!-- REMBOURSEMENTS -->
+                        <h3>REMBOURSEMENTS :</h3>
+                        <ul>
+                            <li>Si vous êtes victime d’une scène que vous jugez HRP ou d’une erreur humaine de votre part, vous pouvez demander le remboursement des pertes que celle-ci a occasionnée.</li>
+                            <li>Si vous êtes victime d’un bug lors de la livraison d’un produit boutique, vous pouvez demander le remboursement des produits ou des tokens perdus (le serveur se garde le libre arbitre de la nature du remboursement).</li>
+                            <li>Pour se faire, il vous faudra alors ouvrir un ticket et fournir l’ensemble des preuves prouvant que vous avez été victime d’une telle scène, de la perte de vos armes (notification de perte) ou d’un bug empêchant la réception de vos items achetés. Idéalement un REC.</li>
+                            <li>Attention : Ce n’est pas aux staffs de chercher les preuves, vous devez nous les apporter.</li>
+                            <li>Nous ne sommes pas tenu de venir en appel privé pour voir vos recs. Nous le faisons si possible, mais ce n’est pas forcément toujours le cas.</li>
+                            <li>Sans preuves de votre part, nous ne serons pas en mesure de procéder à votre remboursement. Les témoignages de vos amis ou autres joueurs ne sont pas pris en compte. Il nous faut du concret.</li>
+                            <li>Aucun remboursement ne sera effectué si la perte résulte d’un bannissement au cours d’une scène.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- ARNAQUES -->
+                        <h3>ARNAQUES :</h3>
+                        <ul>
+                            <li>Il est totalement interdit de procéder à une arnaque lors de la vente ou de l’acquisition d’un bien.</li>
+                            <li>Dans le cas d’une arnaque avérée, un ban permanent sera appliqué jusqu’à ce que la personne rende l’objet de l’arnaque ou paye la facture/amende en question. Un délai de quelques jours vous sera donné afin de rendre le paiement possible. Si au terme de ce délai le remboursement n’a pas été effectué, vous serez ban permanent.</li>
+                            <li>Tout comme pour les demandes de remboursements, des preuves vous seront demandées (Idéalement un rec) afin que nous puissions attester de l’arnaque et du bien qui vous a été pris illégitimement.</li>
+                            <li>Le non-paiement de factures constaté par les forces de l’ordre pourra être puni en RP et conduire à la fédérale à vie. Entraînant par la même occasion la remise à zéro de votre personnage.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- RP SEXE -->
+                        <h3>RP SEXE :</h3>
+                        <ul>
+                            <li>Toute scène liée de près ou de loin au sexe ainsi que toutes les dérives possibles sont interdites sur le serveur.</li>
+                            <li>Exception faite pour les danseuses du Union lors de soirées organisées.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- DISCORD -->
+                        <h3>DISCORD :</h3>
+                        <ul>
+                            <li>Seuls les discords présents dans le salon “Discord” de Révolution RP sont réputés officiels. Ces Discords régissent donc au même règlement que le serveur principal. L’ensemble de ses discours sont la propriété intégrante de Révolution RP.</li>
+                            <li>Si pour le bien de votre entreprise vous devez créer un Discord, la propriété doit être transférée au fondateur ou gérant afin que celui-ci devienne officiel et soit présent dans le salon “Discord”. (La présence d’un membre du staff ne fait pas de la radio une légitimité.)</li>
+                            <li>Toute autre radio, créée sans accord préalable des gérants et/ou du fondateur et dont la promotion est faite aux joueurs de Révolution RP (à petite, moyenne, ou grande échelle) sera considérée comme abusive et entraînera de ce fait le bannissement, du/ou des joueurs ayant créé, géré ou diffusé cette même radio.</li>
+                            <li>Les gangs disposent de radios attitrées sur le discord “Révolution - Gang” celles-ci sont obligatoires et non substituables par le biais de radios dites “personnalisées”.</li>
+                            <li>Les règles de courtoisie sont de mise sur l’ensemble des Discords de Révolution RP. En cas de manquements, des sanctions peuvent être appliquées allant jusqu’au bannissement du discord.</li>
+                            <li>Pour des raisons de Fair-play, la publicité sur d’autres serveurs, de l’ensemble des serveurs Discord que compose Révolution RP, est totalement interdite. Nous nous dégageons de toutes responsabilités envers les autres serveurs en cas de manquement à cette règle et invitons à sanctionner ces joueurs sur leurs serveurs respectifs. De la même manière, toutes publicités que ce soit des serveurs discrets de GTA RP, de jeux, communautaires etc… sont également interdites. Que ce soit via les salons de l’ensemble de nos serveurs ou directement en MP en ciblant nos joueurs. L’entorse à ces règles entraînera votre bannissement permanent de l’ensemble des serveurs Discord de Révolution RP ainsi qu’IG.</li>
+                        </ul>
+
+                        <hr>
+
+                        <!-- CANDIDATURES STAFF -->
+                        <h3>CANDIDATURES STAFF :</h3>
+                        <p>L’équipe Révolution évolue au fil du temps afin de s’adapter au mieux aux conditions du serveur. Par conséquent, nous recherchons à certaines périodes, sur un délai plus ou moins long, des candidats au poste de staff.</p>
+                        <p>Lorsque nous sommes en phase de recrutement, une annonce est faite dans le salon “actualité” et est valable jusqu’à ce qu’une deuxième annonce vienne la clore. Des annonces IG peuvent être faites.</p>
+                        <p>Pour prétendre au poste de staff, certains prérequis sont indispensables :</p>
+                        <ul>
+                            <li>Un bon micro</li>
+                            <li>Connaître le règlement de Révolution RP</li>
+                            <li>Connaître les règles générales du RolePlay</li>
+                            <li>Manier le français correctement, à l’oral ET à l’écrit.</li>
+                            <li>Avoir une ancienneté cohérente sur le serveur.</li>
+                            <li>Ne pas avoir de bans lourds (Troll, Usebug…) ou des bans répétitifs.</li>
+                        </ul>
+                        <p>Toute entorse à l’un de ces points entraînera automatiquement un refus de la candidature.</p>
+                        <p>Il est important et indispensable que votre candidature comporte les éléments suivants (liste non exhaustive) :</p>
+                        <ul>
+                            <li>Profil Steam (Profil > Clic droit > Copier l’adresse de la page)</li>
+                            <li>Nom Discord (Exemple: Revolution#3310)</li>
+                            <li>Age IRL (Minimum 18 ans, inutile de mettre en dessous)</li>
+                            <li>Vos disponibilités</li>
+                            <li>Vos motivations</li>
+                        </ul>
+                        <p>Cette candidature est à envoyer à l’adresse suivante : <a href="mailto:candidaturestaff.frevrp@gmail.com">candidaturestaff.frevrp@gmail.com</a></p>
+                        <p>Suite à cette candidature <strong>envoyée impérativement par mail</strong> (tous les autres moyens, MP, tickets, etc… rendront votre candidature non recevable) les gérants staffs se chargerent de lire celle-ci et suivant les besoins du serveur, contacteront <strong>uniquement les candidats susceptibles d’intégrer</strong>.</p>
+
+                        <h4>L’équipe Révolution.</h4>
+
+                        <p>Lorsque les phases de recrutement sont ouvertes, les candidatures sont lues sous 24H, néanmoins nous nous organisons de sorte à former un petit groupe de quelques candidats afin de les former ensemble pour qu’ils puissent évoluer par la suite ensemble. C’est pourquoi, malgré que votre candidature puisse être intéressante à nos yeux, il est possible que vous soyez recontacté plusieurs jours après l’envoi de celle-ci. Toutefois, si vous ne daignez pas de récupérer vos nouvelles, vous pouvez considérer que votre candidature n’est pas retenue.</p>
+
+                        <hr>
+
+                        <!-- !ADDENDUM -->
+                        <h3>!ADDENDUM :</h3>
+                        <ul>
+                            <li>Il est interdit de prendre l'avantage sur un crash ou une session sob d’un joueur lors d’une scène.</li>
+                            <li><strong>Interpellation</strong> : Lors d’interpellation, si les policiers vous coupent vos moyens de communication (téléphone, radio, GPS, Discord, TeamSpeak, etc.), vous DEVEZ IMPÉRATIVEMENT muter/mettre en sourdine tout vos outils de communication. Si cette règle n’est pas respectée vous serez sanctionné sévèrement (avertissement, ban). Toujours lors d’une interpellation, lorsque vous êtes menotté, vous n’avez plus le droit de toucher à votre inventaire.</li>
+                            <li><strong>Prison Fédérale</strong> : La Prison Fédérale est par définition inviolable, le passage de la première barrière qui se lève est déjà impossible pour quelqu’un de non autorisé, les portes sont toutes lourdes et gardées et verrouillées, imaginez même qu’un hélicoptère qui passerait au dessus se ferait abattre.</li>
+                            <li><strong>Masque</strong> : Lorsqu’un personnage/joueur porte un casque ou un masque (même si des cheveux dépassent), il est IMPOSSIBLE de le reconnaître physiquement ou par sa voix (y compris son sexe), on peut éventuellement reconnaître son ethnie par son accent, mais pas son identité.</li>
+                            <li><strong>Les multiples comptes</strong> ou multi licences de jeu, ne sont pas autorisés sur le serveur. Qui plus est lorsque ces comptes, ou licences, interviennent dans le but de bypasser un ban permanent ou temporaire. Le non-respect de cette règle pourra à la libre interprétation de l’administration, entraîner un ban permanent de l’ensemble de vos comptes, ou licences de jeu.</li>
+                            <li><strong>Les programmes externes ou pratiques donnant un avantage quelconque sont interdits par RévolutionRP et FiveM. Ils entraînent le bannissement permanent de votre licence de jeu sur notre serveur.</strong></li>
+                        </ul>
+                    </div>
+                </section>
+
+             
+                <div class="team-bubble-container">
+                    <div class="team-bubble">
+                        L'équipe de Révolution RP
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+  
+    <div class="modal-overlay redirect-modal" id="redirect-modal">
+        <div class="modal-content">
+            <div class="redirect-message" id="redirect-message">Redirection en cours</div>
+            <div class="redirect-dots" id="redirect-dots">
+                <span>.</span><span>.</span><span>.</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
